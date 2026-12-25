@@ -1,6 +1,6 @@
 import { CoverPhoto } from "@/components/ui/cover-photo";
 import { QuoteButton } from "@/components/ui/quote-button";
-import { hero, site } from "@/content/site";
+import { hero } from "@/content/site";
 
 export const Hero = () => (
   <section
@@ -46,9 +46,6 @@ export const Hero = () => (
         <span className="hidden lg:inline-flex">
           <QuoteButton menuPlacement="above" />
         </span>
-        <p className="font-serif text-lg text-champagne italic sm:text-xl lg:text-bronze">
-          {site.city}
-        </p>
       </div>
     </div>
   </section>

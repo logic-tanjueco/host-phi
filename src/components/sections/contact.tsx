@@ -10,7 +10,7 @@ export const Contact = () => (
     <div className="mt-12 grid items-start gap-12 sm:mt-16 lg:grid-cols-12 lg:gap-16">
       <ul className="border-t border-line lg:col-span-7">
         {linkedChannels.map(({ label, detail, href, isDraft }) => (
-          <li key={label} className="border-b border-line">
+          <li key={label} className="reveal border-b border-line">
             <a
               href={href}
               {...externalLinkProps(href)}
@@ -35,7 +35,7 @@ export const Contact = () => (
           </li>
         ))}
       </ul>
-      <div className="bg-ivory p-7 sm:p-10 lg:col-span-5">
+      <div className="reveal bg-ivory p-7 sm:p-10 lg:col-span-5">
         <h3 className="font-serif text-3xl font-medium">{contact.checklistTitle}</h3>
         <ul className="mt-6">
           {contact.checklist.map((item) => (
