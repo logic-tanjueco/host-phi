@@ -13,7 +13,7 @@ export const Testimonials = () =>
               <blockquote className="font-serif text-3xl leading-snug text-pretty">
                 “{quote}”
               </blockquote>
-              <figcaption className="mt-6 text-taupe">
+              <figcaption className="mt-6 text-body">
                 {name}, {event}
               </figcaption>
             </figure>

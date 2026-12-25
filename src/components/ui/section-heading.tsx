@@ -15,7 +15,7 @@ export const SectionHeading = ({ sectionId, title, intro }: SectionHeadingProps)
       {title}
     </h2>
     {intro ? (
-      <p className="mt-5 max-w-lg text-lg leading-relaxed text-taupe">{intro}</p>
+      <p className="mt-6 max-w-lg text-[1.0625rem] leading-7 text-body">{intro}</p>
     ) : null}
   </div>
 );

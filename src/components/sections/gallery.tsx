@@ -14,7 +14,7 @@ const layout = [
 export const Gallery = () => (
   <Section id="gallery">
     <SectionHeading sectionId="gallery" title={gallery.title} intro={gallery.intro} />
-    <ul className="mt-14 grid grid-cols-2 gap-3 md:grid-cols-12 md:gap-5">
+    <ul className="mt-12 grid grid-cols-2 gap-3 sm:mt-16 sm:gap-4 md:grid-cols-12 md:gap-5">
       {gallery.photos.map((photo, index) => {
         const { tile, sizes } = layout[index % layout.length];
         return (
