@@ -1,6 +1,6 @@
 # Host Phi
 
-One-page website for Host Phi, a professional event host and organizer in Manila, Philippines. Built with Next.js, React, TypeScript and Tailwind CSS.
+One-page website for Host Phi, a professional event host and organizer in Metro Manila. Built with Next.js, React, TypeScript and Tailwind CSS.
 
 ## Run it
 

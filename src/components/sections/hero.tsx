@@ -5,7 +5,7 @@ import { hero, site } from "@/content/site";
 export const Hero = () => (
   <section
     aria-labelledby="hero-title"
-    className="relative -mt-20 min-h-svh overflow-hidden lg:mt-0 lg:grid lg:min-h-[calc(100svh-5.0625rem)] lg:grid-cols-[minmax(0,11fr)_minmax(0,9fr)] lg:overflow-visible"
+    className="relative -mt-[5.0625rem] min-h-svh overflow-hidden lg:mt-0 lg:grid lg:min-h-[calc(100svh-5.0625rem)] lg:grid-cols-[minmax(0,11fr)_minmax(0,9fr)] lg:overflow-visible"
   >
     <div className="absolute inset-x-0 -top-[24%] h-[140%] max-[360px]:-top-[30%] max-[360px]:h-[148%] lg:relative lg:inset-auto lg:top-auto lg:order-last lg:h-auto lg:min-h-full">
       <CoverPhoto
@@ -47,7 +47,7 @@ export const Hero = () => (
           <QuoteButton menuPlacement="above" />
         </span>
         <p className="font-serif text-lg text-champagne italic sm:text-xl lg:text-bronze">
-          {site.city}, {site.country}
+          {site.city}
         </p>
       </div>
     </div>

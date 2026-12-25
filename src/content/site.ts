@@ -61,10 +61,10 @@ type About = Draftable & {
 
 export const site = {
   name: "Host Phi",
-  title: "Host Phi | Event Host and Organizer in Manila",
+  title: "Host Phi | Event Host and Organizer in Metro Manila",
   description:
-    "Host Phi is a professional event host and organizer in Manila for weddings, debuts, corporate events and full organizing.",
-  city: "Manila",
+    "Host Phi is a professional event host and organizer in Metro Manila for weddings, debuts, corporate events and full organizing.",
+  city: "Metro Manila",
   country: "Philippines",
   countryCode: "PH",
   facebook: "https://www.facebook.com/profile.php?id=100087102375658",
@@ -82,7 +82,7 @@ export const navigation = [
 
 export const hero = {
   title: "Celebrations, beautifully hosted.",
-  intro: "A host and organizer in Manila for weddings, debuts, corporate events and full organizing.",
+  intro: "A host and organizer in Metro Manila for weddings, debuts, corporate events and full organizing.",
   photo: {
     src: heroPhoto,
     alt: "Phi hosting on stage in an emerald gown, microphone in hand",
@@ -94,7 +94,7 @@ export const about: About = {
   title: "Meet Phi",
   paragraphs: [
     "A good host is felt more than noticed. The entrance lands on cue, the toasts find their moment, and the room stays with the program.",
-    "Phi hosts and organizes events in Manila, shaping each program around the people in it, whether the day calls for quiet grace or a full dance floor.",
+    "Phi hosts and organizes events in Metro Manila, shaping each program around the people in it, whether the day calls for quiet grace or a full dance floor.",
   ],
   portrait: {
     src: portrait,
@@ -212,7 +212,7 @@ export const faq: { title: string; items: Faq[] } = {
     {
       question: "Which areas does Phi cover?",
       answer:
-        "Phi is based in Manila. If your venue is elsewhere, include it in your message and she will confirm whether she can travel to it.",
+        "Phi is based in Metro Manila. If your venue is elsewhere, include it in your message and she will confirm whether she can travel to it.",
       isDraft: true,
     },
     {
