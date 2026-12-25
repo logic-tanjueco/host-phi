@@ -8,9 +8,9 @@ export const Faq = () => (
       <div className="lg:col-span-4">
         <SectionHeading sectionId="faq" title={faq.title} />
       </div>
-      <div className="border-t border-line lg:col-span-8">
+      <div className="reveal-group border-t border-line lg:col-span-8">
         {faq.items.map(({ question, answer }) => (
-          <details key={question} className="group border-b border-line">
+          <details key={question} className="reveal group border-b border-line">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 font-serif text-2xl leading-snug font-medium transition-colors hover:text-bronze sm:py-6 sm:text-[1.75rem]">
               {question}
               <span

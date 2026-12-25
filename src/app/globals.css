@@ -75,18 +75,35 @@
     scroll-behavior: smooth;
   }
 
-  @supports (animation-timeline: view()) {
-    .reveal {
-      animation: reveal linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 45%;
-    }
-  }
-}
-
-@keyframes reveal {
-  from {
+  html.reveal-ready .reveal {
     opacity: 0;
-    translate: 0 1.5rem;
+    translate: 0 1.25rem;
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      translate 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  html.reveal-ready .reveal.is-visible {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  ul > .reveal:nth-child(2),
+  ol > .reveal:nth-child(2),
+  .reveal-group > .reveal:nth-child(2) {
+    --reveal-delay: 70ms;
+  }
+
+  ul > .reveal:nth-child(3),
+  ol > .reveal:nth-child(3),
+  .reveal-group > .reveal:nth-child(3) {
+    --reveal-delay: 140ms;
+  }
+
+  ul > .reveal:nth-child(n + 4),
+  ol > .reveal:nth-child(n + 4),
+  .reveal-group > .reveal:nth-child(n + 4) {
+    --reveal-delay: 180ms;
   }
 }

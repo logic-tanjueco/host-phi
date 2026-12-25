@@ -34,7 +34,7 @@ const FooterLinks = ({
 
 export const Footer = () => (
   <footer className="on-dark bg-espresso py-16 text-ivory">
-    <div className="shell grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
+    <div className="reveal shell grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
       <div>
         <Wordmark />
         <p className="mt-3 text-linen">
