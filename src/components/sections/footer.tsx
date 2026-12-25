@@ -1,12 +1,13 @@
+import { FacebookIcon, quoteChannelIcons } from "@/components/ui/contact-icons";
 import { Wordmark } from "@/components/ui/wordmark";
 import { navigation, site } from "@/content/site";
-import { externalLinkProps, linkedChannels } from "@/lib/contact";
+import { externalLinkProps, isWebLink, quoteChannels } from "@/lib/contact";
 
-const FacebookIcon = () => (
-  <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6 fill-current">
-    <path d="M14.5 8.5V6.8c0-.7.5-1.3 1.2-1.3H17V3h-2.2C12.6 3 11 4.6 11 6.8v1.7H9v2.7h2V21h3.5v-9.8h2.3l.4-2.7h-2.7z" />
-  </svg>
-);
+const iconLinkClassName =
+  "inline-flex size-11 items-center justify-center text-ivory transition-colors hover:text-champagne";
+
+const socialLabel = (label: "Facebook" | "Messenger" | "Viber" | "Phone") =>
+  label === "Phone" ? `Call ${site.name}` : `${site.name} on ${label}`;
 
 const FooterLinks = ({
   label,
@@ -40,19 +41,38 @@ export const Footer = () => (
         <p className="mt-3 text-linen">
           Event host and organizer in {site.city}
         </p>
-        <a
-          href={site.facebook}
-          {...externalLinkProps(site.facebook)}
-          aria-label="Host Phi on Facebook"
-          className="mt-4 inline-flex size-11 items-center justify-center text-ivory transition-colors hover:text-champagne"
-        >
-          <FacebookIcon />
-          <span className="sr-only">(opens in a new tab)</span>
-        </a>
+        <ul className="mt-4 flex items-center">
+          <li>
+            <a
+              href={site.facebook}
+              {...externalLinkProps(site.facebook)}
+              aria-label={socialLabel("Facebook")}
+              className={iconLinkClassName}
+            >
+              <FacebookIcon />
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+          {quoteChannels.map(({ label, href }) => {
+            const Icon = quoteChannelIcons[label];
+            return (
+              <li key={label}>
+                <a
+                  href={href}
+                  {...externalLinkProps(href)}
+                  aria-label={socialLabel(label)}
+                  className={iconLinkClassName}
+                >
+                  <Icon />
+                  {isWebLink(href) ? <span className="sr-only">(opens in a new tab)</span> : null}
+                </a>
+              </li>
+            );
+          })}
+        </ul>
       </div>
       <div className="lg:justify-self-end">
         <FooterLinks label="Footer" links={navigation} />
-        <FooterLinks label="Contact" links={linkedChannels} />
       </div>
       <p className="border-t border-champagne/30 pt-6 text-linen lg:col-span-2">© {site.name}</p>
     </div>
