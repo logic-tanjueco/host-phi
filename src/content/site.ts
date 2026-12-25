@@ -60,6 +60,7 @@ type About = {
 
 export const site = {
   name: "Host Phi",
+  hostName: "Sophia Bautista",
   title: "Host Phi | Event Host and Organizer in Metro Manila",
   description:
     "Host Phi is a professional event host and organizer in Metro Manila for weddings, debuts, corporate events and full organizing.",
