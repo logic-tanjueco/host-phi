@@ -6,6 +6,10 @@ const hasLink = (channel: ContactChannel): channel is LinkedChannel => channel.h
 
 export const linkedChannels = contact.channels.filter(hasLink);
 
+const quoteLabels: ContactChannel["label"][] = ["Messenger", "Viber", "Phone"];
+
+export const quoteChannels = linkedChannels.filter(({ label }) => quoteLabels.includes(label));
+
 export const isWebLink = (href: string) => href.startsWith("https://");
 
 export const externalLinkProps = (href: string) =>

@@ -47,7 +47,7 @@ export const Header = () => {
           </ul>
         </nav>
         <div className="hidden lg:block">
-          <QuoteButton />
+          <QuoteButton menuAlign="end" />
         </div>
         <MobileMenu />
       </div>

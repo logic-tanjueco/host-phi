@@ -6,11 +6,11 @@ import { services } from "@/content/site";
 export const Services = () => (
   <Section id="services" className="bg-sand">
     <SectionHeading sectionId="services" title={services.title} intro={services.intro} />
-    <ul className="mt-12 grid gap-y-12 sm:mt-16 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-14 lg:grid-cols-3 lg:gap-x-10">
+    <ul className="mt-12 grid gap-y-12 sm:mt-16 sm:grid-cols-2 sm:gap-x-10 sm:gap-y-16 lg:gap-x-16">
       {services.items.map(({ name, description, photo }) => (
         <li
           key={name}
-          className="reveal grid grid-cols-[7.5rem_minmax(0,1fr)] items-start gap-5 sm:block lg:nth-[3n+2]:mt-16"
+          className="reveal grid grid-cols-[7.5rem_minmax(0,1fr)] items-start gap-5 sm:block"
         >
           <CoverPhoto
             photo={photo}

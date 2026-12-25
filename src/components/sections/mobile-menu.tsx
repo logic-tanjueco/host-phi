@@ -40,7 +40,7 @@ export const MobileMenu = () => {
               ))}
             </ul>
           </nav>
-          <QuoteButton className="w-full shrink-0" onClick={close} />
+          <QuoteButton className="w-full shrink-0" menuLayout="stacked" onNavigate={close} />
         </div>
       </dialog>
     </div>

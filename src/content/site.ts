@@ -1,8 +1,6 @@
 import type { StaticImageData } from "next/image";
-import birthdays from "../../public/images/birthdays.jpg";
 import corporate from "../../public/images/corporate.jpg";
 import debuts from "../../public/images/debuts.jpg";
-import family from "../../public/images/family.jpg";
 import gallery1 from "../../public/images/gallery-1.jpg";
 import gallery2 from "../../public/images/gallery-2.jpg";
 import gallery3 from "../../public/images/gallery-3.jpg";
@@ -65,13 +63,14 @@ export const site = {
   name: "Host Phi",
   title: "Host Phi | Event Host and Organizer in Manila",
   description:
-    "Host Phi is a professional event host and organizer in Manila for weddings, debuts, birthdays, family milestones and corporate events.",
+    "Host Phi is a professional event host and organizer in Manila for weddings, debuts, corporate events and full organizing.",
   city: "Manila",
   country: "Philippines",
   countryCode: "PH",
+  facebook: "https://www.facebook.com/profile.php?id=100087102375658",
 };
 
-export const quoteLink = { label: "Request a quote", href: "#contact" };
+export const quoteLink = { label: "Request a quote" };
 
 export const navigation = [
   { label: "About", href: "#about" },
@@ -83,7 +82,7 @@ export const navigation = [
 
 export const hero = {
   title: "Celebrations, beautifully hosted.",
-  intro: "A host and organizer in Manila for weddings, debuts, birthdays and corporate events.",
+  intro: "A host and organizer in Manila for weddings, debuts, corporate events and full organizing.",
   photo: {
     src: heroPhoto,
     alt: "Phi hosting on stage in an emerald gown, microphone in hand",
@@ -126,12 +125,6 @@ export const services = {
       photo: { src: debuts, alt: "Bouquet of cream and peach roses with berries" },
     },
     {
-      name: "Birthdays and kids’ parties",
-      description:
-        "Games, cake and timing that suit the age of the room.",
-      photo: { src: birthdays, alt: "Cluster of colorful party balloons" },
-    },
-    {
       name: "Corporate events and launches",
       description:
         "Clear introductions and a program that keeps to time.",
@@ -140,12 +133,6 @@ export const services = {
         alt: "Phi standing in front of a balloon frame at a community meetup",
         position: "50% 42%",
       },
-    },
-    {
-      name: "Christenings, anniversaries and reunions",
-      description:
-        "Warm, unhurried hosting for gatherings where everyone belongs.",
-      photo: { src: family, alt: "Long table set with bright flowers and glassware" },
     },
     {
       name: "Full organizing and coordination",

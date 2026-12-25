@@ -26,7 +26,7 @@ Anything Phi still needs to confirm shows a dashed badge on the site, in product
 
 - [ ] Add Instagram and WhatsApp links, or leave them hidden.
 - [ ] Confirm the "Meet Phi" text and the FAQ answers.
-- [ ] Replace the remaining stock photos for debuts, birthdays, family events and full organizing.
+- [ ] Replace the remaining stock photos for debuts and full organizing.
 
 ## Edit the content
 
@@ -65,5 +65,5 @@ Import this repository in Vercel and keep the default settings. No environment v
 ## Credits
 
 - Photos of Phi were supplied for this site.
-- The remaining stock photos, for debuts, birthdays, family events and full organizing, are from Unsplash, under the [Unsplash License](https://unsplash.com/license). They do not show Phi or her events.
+- The remaining stock photos, for debuts and full organizing, are from Unsplash, under the [Unsplash License](https://unsplash.com/license). They do not show Phi or her events.
 - Cormorant Garamond and Jost are under the SIL Open Font License. `src/assets/` holds a copy of Cormorant Garamond for the social preview image and site icon.

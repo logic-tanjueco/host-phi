@@ -37,10 +37,14 @@ export const Hero = () => (
       </p>
       <div className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-3 lg:mt-9 lg:gap-y-4">
         <span className="lg:hidden">
-          <QuoteButton tone="light" />
+          <QuoteButton
+            tone="light"
+            menuPlacement="above"
+            menuClassName="w-[min(20rem,calc(100vw-2.5rem))]"
+          />
         </span>
         <span className="hidden lg:inline-flex">
-          <QuoteButton />
+          <QuoteButton menuPlacement="above" />
         </span>
         <p className="font-serif text-lg text-champagne italic sm:text-xl lg:text-bronze">
           {site.city}, {site.country}
