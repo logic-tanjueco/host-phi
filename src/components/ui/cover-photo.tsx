@@ -27,6 +27,7 @@ export const CoverPhoto = ({
       preload={isLeading}
       fetchPriority={isLeading ? "high" : undefined}
       className={`object-cover ${imageClassName}`}
+      style={photo.position ? { objectPosition: photo.position } : undefined}
     />
   </div>
 );

@@ -28,8 +28,7 @@ export const HowItWorks = () => (
       <CoverPhoto
         photo={howItWorks.photo}
         sizes="(min-width: 1024px) 56rem, 100vw"
-        className="reveal aspect-3/2 lg:col-span-5 lg:aspect-auto lg:min-h-full"
-        imageClassName="object-[45%_50%]"
+        className="reveal aspect-4/5 lg:col-span-5 lg:aspect-auto lg:min-h-full"
       />
     </div>
   </Section>

@@ -26,8 +26,7 @@ Anything Phi still needs to confirm shows a dashed badge on the site, in product
 
 - [ ] Add Instagram and WhatsApp links, or leave them hidden.
 - [ ] Confirm the "Meet Phi" text and the FAQ answers.
-- [ ] Add a portrait of Phi.
-- [ ] Replace the stock photos with photos from Phi's own events.
+- [ ] Replace the remaining stock photos for debuts, birthdays, family events and full organizing.
 
 ## Edit the content
 
@@ -49,11 +48,7 @@ Set `href` for each channel, or set it to `null` to hide the channel.
 
 Replace a file in `public/images/` and keep its filename. Update its `alt` text in `src/content/site.ts` to describe the new photo.
 
-To add Phi's portrait, save it as `public/images/portrait.jpg`, import it at the top of `src/content/site.ts` like the other photos, and set it in `about`:
-
-```ts
-portrait: { src: portrait, alt: "Phi hosting a wedding reception" },
-```
+Phi's portrait is `public/images/portrait.jpg`. If you replace it, update the `alt` text in `about` inside `src/content/site.ts`.
 
 ### Testimonials
 
@@ -69,5 +64,6 @@ Import this repository in Vercel and keep the default settings. No environment v
 
 ## Credits
 
-- Placeholder photos are from Unsplash, under the [Unsplash License](https://unsplash.com/license). They do not show Phi or her events.
+- Photos of Phi were supplied for this site.
+- The remaining stock photos, for debuts, birthdays, family events and full organizing, are from Unsplash, under the [Unsplash License](https://unsplash.com/license). They do not show Phi or her events.
 - Cormorant Garamond and Jost are under the SIL Open Font License. `src/assets/` holds a copy of Cormorant Garamond for the social preview image and site icon.

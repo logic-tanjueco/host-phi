@@ -40,7 +40,7 @@ const OpenGraphImage = () =>
         src={`data:image/jpeg;base64,${photo}`}
         width={520}
         height={630}
-        style={{ objectFit: "cover", objectPosition: "25% 50%" }}
+        style={{ objectFit: "cover", objectPosition: "36% 35%" }}
       />
     </div>,
     size,

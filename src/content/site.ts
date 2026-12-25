@@ -11,11 +11,14 @@ import gallery5 from "../../public/images/gallery-5.jpg";
 import heroPhoto from "../../public/images/hero.jpg";
 import microphone from "../../public/images/microphone.jpg";
 import organizing from "../../public/images/organizing.jpg";
+import portrait from "../../public/images/portrait.jpg";
 import weddings from "../../public/images/weddings.jpg";
 
 export type Photo = {
   src: StaticImageData;
   alt: string;
+  /** Keeps the subject in frame when the photo is cropped. */
+  position?: string;
 };
 
 /** `isDraft` shows a visible badge on the site. Remove it once Phi confirms the item. */
@@ -55,8 +58,7 @@ export type ContactChannel = Draftable & {
 type About = Draftable & {
   title: string;
   paragraphs: string[];
-  /** Phi's portrait. While this is `null`, a monogram panel is shown. */
-  portrait: Photo | null;
+  portrait: Photo;
 };
 
 export const site = {
@@ -85,7 +87,8 @@ export const hero = {
     "Phi is a professional event host and organizer in Manila, for weddings, debuts, birthdays and corporate events.",
   photo: {
     src: heroPhoto,
-    alt: "Outdoor ceremony aisle lined with blush and ivory flowers and gold chairs",
+    alt: "Phi hosting on stage in an emerald gown, microphone in hand",
+    position: "36% 40%",
   } satisfies Photo,
 };
 
@@ -95,7 +98,11 @@ export const about: About = {
     "A good host is felt more than noticed. The entrance lands on cue, the toasts find their moment, and nobody at table nine wonders what happens next.",
     "That is the work Phi does. She hosts and organizes events in Manila, and shapes each program around the people in the room, whether the day calls for quiet grace or a full dance floor.",
   ],
-  portrait: null,
+  portrait: {
+    src: portrait,
+    alt: "Phi smiling with a microphone and notes in front of a floral stage",
+    position: "58% 28%",
+  },
   isDraft: true,
 };
 
@@ -108,7 +115,11 @@ export const services = {
       name: "Weddings",
       description:
         "From the grand entrance to the last dance, a reception that moves with ease and leaves room for the moments you will remember.",
-      photo: { src: weddings, alt: "Floral arrangement on a draped wedding arch" },
+      photo: {
+        src: weddings,
+        alt: "Phi holding a microphone in front of a balloon arch at a celebration",
+        position: "42% 28%",
+      },
     },
     {
       name: "Debuts",
@@ -126,7 +137,11 @@ export const services = {
       name: "Corporate events and launches",
       description:
         "Clear introductions, a program that keeps to time and a polished voice for your brand.",
-      photo: { src: corporate, alt: "Guests seated in a hall facing a presentation" },
+      photo: {
+        src: corporate,
+        alt: "Phi standing in front of a balloon frame at a community meetup",
+        position: "50% 42%",
+      },
     },
     {
       name: "Christenings, anniversaries and reunions",
@@ -144,14 +159,34 @@ export const services = {
 };
 
 export const gallery = {
-  title: "A mood for every milestone",
-  intro: "Candlelit or sunlit, intimate or grand. Tell Phi the feeling you have in mind.",
+  title: "From events Phi has hosted",
+  intro: "Weddings, celebrations and community gatherings, with Phi on the microphone.",
   photos: [
-    { src: gallery1, alt: "Reception hall with draped fabric and warm string lights" },
-    { src: gallery2, alt: "Bride holding a bouquet of peach and white roses" },
-    { src: gallery3, alt: "Garden gazebo set for a ceremony with a petal-lined aisle" },
-    { src: gallery4, alt: "Guests raising their glasses under string lights" },
-    { src: gallery5, alt: "Couple holding hands in a sunlit garden" },
+    {
+      src: gallery3,
+      alt: "Phi hosting on stage in an emerald gown, microphone in hand",
+      position: "36% 42%",
+    },
+    {
+      src: gallery1,
+      alt: "Phi smiling with a microphone in front of white flowers and a tufted sofa",
+      position: "62% 32%",
+    },
+    {
+      src: gallery2,
+      alt: "Phi hosting in front of a peach and gold balloon arch",
+      position: "50% 20%",
+    },
+    {
+      src: gallery4,
+      alt: "Phi at a community meetup framed by black and orange balloons",
+      position: "50% 45%",
+    },
+    {
+      src: gallery5,
+      alt: "Phi speaking into a microphone while holding her hosting notes",
+      position: "55% 18%",
+    },
   ] satisfies Photo[],
 };
 
@@ -159,7 +194,8 @@ export const howItWorks = {
   title: "How it works",
   photo: {
     src: microphone,
-    alt: "Microphone on a stand in front of a softly lit crowd",
+    alt: "Phi speaking into a microphone while holding her hosting notes",
+    position: "55% 20%",
   } satisfies Photo,
   steps: [
     {
