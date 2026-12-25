@@ -79,7 +79,7 @@ export const MessageButton = () => {
         onClick={(event) => {
           if (event.target === event.currentTarget) close();
         }}
-        className="fixed inset-auto right-[max(0.75rem,env(safe-area-inset-right))] bottom-[max(0.75rem,env(safe-area-inset-bottom))] m-0 flex h-[min(40rem,calc(100dvh-1.5rem))] w-[min(22.5rem,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-2xl border-0 bg-white p-0 text-[#050505] shadow-[0_12px_40px_rgba(0,0,0,0.18)] backdrop:bg-black/25"
+        className="fixed inset-auto right-[max(0.75rem,env(safe-area-inset-right))] bottom-[max(0.75rem,env(safe-area-inset-bottom))] m-0 hidden h-[min(40rem,calc(100dvh-1.5rem))] w-[min(22.5rem,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-2xl border-0 bg-white p-0 text-[#050505] shadow-[0_12px_40px_rgba(0,0,0,0.18)] open:flex backdrop:bg-black/25"
       >
         <div className="flex items-center gap-2 border-b border-[#e4e6eb] px-3 py-2.5">
           <HostAvatar size="sm" />
