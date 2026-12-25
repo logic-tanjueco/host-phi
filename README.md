@@ -24,7 +24,7 @@ Open http://localhost:3000.
 
 Anything Phi still needs to confirm shows a dashed badge on the site, in production too. Each badge comes from an `isDraft: true` line in `src/content/site.ts`. Remove that line once the item is confirmed.
 
-- [ ] Replace the sample contact links. They currently open each app's home page, and the phone number is not real.
+- [ ] Add Instagram and WhatsApp links, or leave them hidden.
 - [ ] Confirm the "Meet Phi" text and the FAQ answers.
 - [ ] Add a portrait of Phi.
 - [ ] Replace the stock photos with photos from Phi's own events.
@@ -39,7 +39,7 @@ Set `href` for each channel, or set it to `null` to hide the channel.
 
 | Channel | Format |
 | --- | --- |
-| Messenger | `https://m.me/<page-name>` |
+| Messenger | `https://m.me/<page-name or profile id>` |
 | Instagram | `https://ig.me/m/<username>` |
 | Viber | `viber://chat?number=%2B63XXXXXXXXXX` |
 | WhatsApp | `https://wa.me/63XXXXXXXXXX` |
