@@ -22,8 +22,6 @@ Open http://localhost:3000.
 
 ## Before launch
 
-Anything Phi still needs to confirm shows a dashed badge on the site, in production too. Each badge comes from an `isDraft: true` line in `src/content/site.ts`. Remove that line once the item is confirmed.
-
 - [ ] Add Instagram and WhatsApp links, or leave them hidden.
 - [ ] Confirm the "Meet Phi" text and the FAQ answers.
 - [ ] Replace the remaining stock photos for debuts and full organizing.

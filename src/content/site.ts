@@ -19,7 +19,6 @@ export type Photo = {
   position?: string;
 };
 
-/** `isDraft` shows a visible badge on the site. Remove it once Phi confirms the item. */
 type Draftable = {
   isDraft?: boolean;
 };
@@ -41,7 +40,7 @@ export type Testimonial = {
   event: string;
 };
 
-export type Faq = Draftable & {
+export type Faq = {
   question: string;
   answer: string;
 };
@@ -53,7 +52,7 @@ export type ContactChannel = Draftable & {
   href: string | null;
 };
 
-type About = Draftable & {
+type About = {
   title: string;
   paragraphs: string[];
   portrait: Photo;
@@ -101,7 +100,6 @@ export const about: About = {
     alt: "Phi smiling with a microphone and notes in front of a floral stage",
     position: "58% 28%",
   },
-  isDraft: true,
 };
 
 export const services = {
@@ -213,25 +211,21 @@ export const faq: { title: string; items: Faq[] } = {
       question: "Which areas does Phi cover?",
       answer:
         "Phi is based in Metro Manila. If your venue is elsewhere, include it in your message and she will confirm whether she can travel to it.",
-      isDraft: true,
     },
     {
       question: "Which languages can the program be in?",
       answer:
         "Tell Phi which language your guests are most comfortable with, and she will confirm how she can host it.",
-      isDraft: true,
     },
     {
       question: "How early should we book?",
       answer:
         "As soon as you have a date and a venue. Dates are confirmed one event at a time, so an early message gives you the best chance of getting yours.",
-      isDraft: true,
     },
     {
       question: "What is the difference between hosting and full organizing?",
       answer:
         "Hosting covers the program itself: introductions, games, toasts and timing. Full organizing also covers the planning before the event and the coordination on the day.",
-      isDraft: true,
     },
     {
       question: "How much does it cost?",
