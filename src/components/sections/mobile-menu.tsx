@@ -5,7 +5,7 @@ import { QuoteButton } from "@/components/ui/quote-button";
 import { navigation, site } from "@/content/site";
 
 const toggleClassName =
-  "inline-flex min-h-11 items-center px-1 text-base underline decoration-bronze decoration-1 underline-offset-8";
+  "inline-flex min-h-11 items-center px-1 text-base underline decoration-current decoration-1 underline-offset-8";
 
 export const MobileMenu = () => {
   const dialogRef = useRef<HTMLDialogElement>(null);

@@ -7,7 +7,7 @@ import { externalLinkProps, isWebLink, linkedChannels } from "@/lib/contact";
 export const Contact = () => (
   <Section id="contact" className="bg-sand">
     <SectionHeading sectionId="contact" title={contact.title} intro={contact.intro} />
-    <div className="mt-14 grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
+    <div className="mt-12 grid items-start gap-12 sm:mt-16 lg:grid-cols-12 lg:gap-16">
       <ul className="border-t border-line lg:col-span-7">
         {linkedChannels.map(({ label, detail, href, isDraft }) => (
           <li key={label} className="border-b border-line">
@@ -18,7 +18,7 @@ export const Contact = () => (
             >
               <span>
                 <span className="block font-serif text-3xl font-medium sm:text-4xl">{label}</span>
-                <span className="mt-1 block text-taupe">{detail}</span>
+                <span className="mt-1 block text-body">{detail}</span>
               </span>
               <span className="flex items-center gap-5">
                 <DraftBadge isDraft={isDraft} label="Sample link" />

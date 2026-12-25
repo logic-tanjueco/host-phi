@@ -6,7 +6,7 @@ import { about } from "@/content/site";
 
 export const About = () => (
   <Section id="about">
-    <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+    <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
       <div className="reveal lg:col-span-5">
         <CoverPhoto
           photo={about.portrait}
@@ -16,7 +16,7 @@ export const About = () => (
       </div>
       <div className="lg:col-span-6 lg:col-start-7">
         <SectionHeading sectionId="about" title={about.title} />
-        <div className="reveal mt-8 max-w-xl space-y-5 text-lg leading-relaxed text-taupe">
+        <div className="reveal mt-8 max-w-xl space-y-5 text-[1.0625rem] leading-7 text-body">
           {about.paragraphs.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}

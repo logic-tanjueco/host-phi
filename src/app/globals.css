@@ -5,8 +5,9 @@
   --color-sand: #f2e9dc;
   --color-line: #ddcfbb;
   --color-champagne: #d3b680;
-  --color-bronze: #80602f;
-  --color-taupe: #6b5d52;
+  --color-bronze: #6e5228;
+  --color-taupe: #5c4c42;
+  --color-body: #4a3d34;
   --color-espresso: #2e231c;
   --color-linen: #d9cbbb;
 }
@@ -58,7 +59,7 @@
 }
 
 @utility section-space {
-  padding-block: clamp(5rem, 11vw, 9rem);
+  padding-block: clamp(5rem, 11vw, 8.5rem);
 }
 
 @utility display-title {

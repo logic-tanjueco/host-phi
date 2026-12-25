@@ -27,11 +27,11 @@ const FooterLinks = ({
 );
 
 export const Footer = () => (
-  <footer className="on-dark bg-espresso py-12 text-ivory">
-    <div className="shell grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+  <footer className="on-dark bg-espresso py-16 text-ivory">
+    <div className="shell grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
       <div>
         <Wordmark />
-        <p className="mt-2 text-linen">
+        <p className="mt-3 text-linen">
           Event host and organizer in {site.city}, {site.country}
         </p>
       </div>

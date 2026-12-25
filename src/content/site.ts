@@ -83,8 +83,7 @@ export const navigation = [
 
 export const hero = {
   title: "Celebrations, beautifully hosted.",
-  intro:
-    "Phi is a professional event host and organizer in Manila, for weddings, debuts, birthdays and corporate events.",
+  intro: "A host and organizer in Manila for weddings, debuts, birthdays and corporate events.",
   photo: {
     src: heroPhoto,
     alt: "Phi hosting on stage in an emerald gown, microphone in hand",
@@ -95,8 +94,8 @@ export const hero = {
 export const about: About = {
   title: "Meet Phi",
   paragraphs: [
-    "A good host is felt more than noticed. The entrance lands on cue, the toasts find their moment, and nobody at table nine wonders what happens next.",
-    "That is the work Phi does. She hosts and organizes events in Manila, and shapes each program around the people in the room, whether the day calls for quiet grace or a full dance floor.",
+    "A good host is felt more than noticed. The entrance lands on cue, the toasts find their moment, and the room stays with the program.",
+    "Phi hosts and organizes events in Manila, shaping each program around the people in it, whether the day calls for quiet grace or a full dance floor.",
   ],
   portrait: {
     src: portrait,
@@ -108,13 +107,12 @@ export const about: About = {
 
 export const services = {
   title: "Occasions Phi hosts",
-  intro:
-    "Book Phi as your host for the program, or have her organize the event as well.",
+  intro: "Phi hosts the program and can organize the event.",
   items: [
     {
       name: "Weddings",
       description:
-        "From the grand entrance to the last dance, a reception that moves with ease and leaves room for the moments you will remember.",
+        "A reception that moves with ease, from the entrance to the last dance.",
       photo: {
         src: weddings,
         alt: "Phi holding a microphone in front of a balloon arch at a celebration",
@@ -124,19 +122,19 @@ export const services = {
     {
       name: "Debuts",
       description:
-        "Eighteen roses, eighteen candles and one celebrant, each given its proper moment.",
+        "Eighteen roses, eighteen candles, and the celebrant at the center.",
       photo: { src: debuts, alt: "Bouquet of cream and peach roses with berries" },
     },
     {
       name: "Birthdays and kids’ parties",
       description:
-        "Games, giveaways and cake at the right time, with energy that suits the age of the crowd.",
+        "Games, cake and timing that suit the age of the room.",
       photo: { src: birthdays, alt: "Cluster of colorful party balloons" },
     },
     {
       name: "Corporate events and launches",
       description:
-        "Clear introductions, a program that keeps to time and a polished voice for your brand.",
+        "Clear introductions and a program that keeps to time.",
       photo: {
         src: corporate,
         alt: "Phi standing in front of a balloon frame at a community meetup",
@@ -146,13 +144,13 @@ export const services = {
     {
       name: "Christenings, anniversaries and reunions",
       description:
-        "Warm, unhurried hosting for the gatherings where everyone is family, or about to be.",
+        "Warm, unhurried hosting for gatherings where everyone belongs.",
       photo: { src: family, alt: "Long table set with bright flowers and glassware" },
     },
     {
       name: "Full organizing and coordination",
       description:
-        "Planning, suppliers and the flow of the day in one pair of hands, so you can be a guest at your own event.",
+        "Planning and the flow of the day, so you can be a guest at your own event.",
       photo: { src: organizing, alt: "Banquet table with small vases of fresh flowers" },
     },
   ] satisfies Service[],
@@ -160,7 +158,7 @@ export const services = {
 
 export const gallery = {
   title: "From events Phi has hosted",
-  intro: "Weddings, celebrations and community gatherings, with Phi on the microphone.",
+  intro: "Weddings, celebrations and gatherings, with Phi on the microphone.",
   photos: [
     {
       src: gallery3,
@@ -185,7 +183,7 @@ export const gallery = {
     {
       src: gallery5,
       alt: "Phi speaking into a microphone while holding her hosting notes",
-      position: "55% 18%",
+      position: "52% 42%",
     },
   ] satisfies Photo[],
 };
@@ -195,18 +193,18 @@ export const howItWorks = {
   photo: {
     src: microphone,
     alt: "Phi speaking into a microphone while holding her hosting notes",
-    position: "55% 20%",
+    position: "52% 46%",
   } satisfies Photo,
   steps: [
     {
       title: "Message Phi",
       description:
-        "Send your date, venue and the kind of event you are planning. Phi will reply with a quote for it.",
+        "Send the date, venue and kind of event. Phi replies with a quote.",
     },
     {
       title: "Plan the program together",
       description:
-        "Go through the flow, the names, the music and the moments that matter to you.",
+        "Go through the flow, the names, the music and the moments that matter.",
     },
     {
       title: "Enjoy the event",
@@ -264,7 +262,7 @@ export const contact: {
   checklist: string[];
 } = {
   title: "Tell Phi about your event",
-  intro: "Send a message wherever you already chat. A few details are enough to start.",
+  intro: "Message Phi with the date, venue and a few details about the day.",
   channels: [
     {
       label: "Messenger",
