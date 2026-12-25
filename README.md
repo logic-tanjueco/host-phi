@@ -1,6 +1,6 @@
 # Host Phi
 
-One-page website for Host Phi, a professional event host and organizer in Manila, Philippines. Built with Next.js, React, TypeScript and Tailwind CSS.
+One-page website for Host Phi, a professional event host and organizer in Metro Manila. Built with Next.js, React, TypeScript and Tailwind CSS.
 
 ## Run it
 
@@ -21,8 +21,6 @@ Open http://localhost:3000.
 | `npm run start` | Serves the production build |
 
 ## Before launch
-
-Anything Phi still needs to confirm shows a dashed badge on the site, in production too. Each badge comes from an `isDraft: true` line in `src/content/site.ts`. Remove that line once the item is confirmed.
 
 - [ ] Add Instagram and WhatsApp links, or leave them hidden.
 - [ ] Confirm the "Meet Phi" text and the FAQ answers.

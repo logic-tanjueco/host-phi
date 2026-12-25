@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
+import { ContactChannelList } from "@/components/ui/contact-channel-list";
 import { quoteLink } from "@/content/site";
-import { externalLinkProps, isWebLink, quoteChannels } from "@/lib/contact";
 
 type QuoteButtonProps = {
   className?: string;
@@ -86,22 +86,7 @@ export const QuoteButton = ({
       id={panelId}
       className={`border border-line bg-ivory text-espresso shadow-sm ${panelPosition} ${menuClassName}`}
     >
-      <ul>
-        {quoteChannels.map(({ label, detail, href }) => (
-          <li key={label} className="border-b border-line last:border-b-0">
-            <a
-              href={href}
-              {...externalLinkProps(href)}
-              onClick={close}
-              className="flex min-h-12 flex-col justify-center px-4 py-2.5 transition-colors hover:bg-sand"
-            >
-              <span>{label}</span>
-              <span className="text-sm text-body">{detail}</span>
-              {isWebLink(href) ? <span className="sr-only">(opens in a new tab)</span> : null}
-            </a>
-          </li>
-        ))}
-      </ul>
+      <ContactChannelList onNavigate={close} />
     </div>
   ) : null;
 

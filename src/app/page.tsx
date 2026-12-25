@@ -5,6 +5,7 @@ import { Footer } from "@/components/sections/footer";
 import { Gallery } from "@/components/sections/gallery";
 import { Header } from "@/components/sections/header";
 import { Hero } from "@/components/sections/hero";
+import { MessageButton } from "@/components/ui/message-button";
 import { HowItWorks } from "@/components/sections/how-it-works";
 import { Services } from "@/components/sections/services";
 import { Testimonials } from "@/components/sections/testimonials";
@@ -34,6 +35,7 @@ const HomePage = () => (
       <Contact />
     </main>
     <Footer />
+    <MessageButton />
   </>
 );
 

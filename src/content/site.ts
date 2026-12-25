@@ -19,7 +19,6 @@ export type Photo = {
   position?: string;
 };
 
-/** `isDraft` shows a visible badge on the site. Remove it once Phi confirms the item. */
 type Draftable = {
   isDraft?: boolean;
 };
@@ -41,7 +40,7 @@ export type Testimonial = {
   event: string;
 };
 
-export type Faq = Draftable & {
+export type Faq = {
   question: string;
   answer: string;
 };
@@ -53,7 +52,7 @@ export type ContactChannel = Draftable & {
   href: string | null;
 };
 
-type About = Draftable & {
+type About = {
   title: string;
   paragraphs: string[];
   portrait: Photo;
@@ -61,10 +60,11 @@ type About = Draftable & {
 
 export const site = {
   name: "Host Phi",
-  title: "Host Phi | Event Host and Organizer in Manila",
+  hostName: "Sophia Bautista",
+  title: "Host Phi | Event Host and Organizer in Metro Manila",
   description:
-    "Host Phi is a professional event host and organizer in Manila for weddings, debuts, corporate events and full organizing.",
-  city: "Manila",
+    "Host Phi is a professional event host and organizer in Metro Manila for weddings, debuts, corporate events and full organizing.",
+  city: "Metro Manila",
   country: "Philippines",
   countryCode: "PH",
   facebook: "https://www.facebook.com/profile.php?id=100087102375658",
@@ -82,7 +82,7 @@ export const navigation = [
 
 export const hero = {
   title: "Celebrations, beautifully hosted.",
-  intro: "A host and organizer in Manila for weddings, debuts, corporate events and full organizing.",
+  intro: "A host and organizer in Metro Manila for weddings, debuts, corporate events and full organizing.",
   photo: {
     src: heroPhoto,
     alt: "Phi hosting on stage in an emerald gown, microphone in hand",
@@ -94,14 +94,13 @@ export const about: About = {
   title: "Meet Phi",
   paragraphs: [
     "A good host is felt more than noticed. The entrance lands on cue, the toasts find their moment, and the room stays with the program.",
-    "Phi hosts and organizes events in Manila, shaping each program around the people in it, whether the day calls for quiet grace or a full dance floor.",
+    "Phi hosts and organizes events in Metro Manila, shaping each program around the people in it, whether the day calls for quiet grace or a full dance floor.",
   ],
   portrait: {
     src: portrait,
     alt: "Phi smiling with a microphone and notes in front of a floral stage",
     position: "58% 28%",
   },
-  isDraft: true,
 };
 
 export const services = {
@@ -212,26 +211,22 @@ export const faq: { title: string; items: Faq[] } = {
     {
       question: "Which areas does Phi cover?",
       answer:
-        "Phi is based in Manila. If your venue is elsewhere, include it in your message and she will confirm whether she can travel to it.",
-      isDraft: true,
+        "Phi is based in Metro Manila. If your venue is elsewhere, include it in your message and she will confirm whether she can travel to it.",
     },
     {
       question: "Which languages can the program be in?",
       answer:
         "Tell Phi which language your guests are most comfortable with, and she will confirm how she can host it.",
-      isDraft: true,
     },
     {
       question: "How early should we book?",
       answer:
         "As soon as you have a date and a venue. Dates are confirmed one event at a time, so an early message gives you the best chance of getting yours.",
-      isDraft: true,
     },
     {
       question: "What is the difference between hosting and full organizing?",
       answer:
         "Hosting covers the program itself: introductions, games, toasts and timing. Full organizing also covers the planning before the event and the coordination on the day.",
-      isDraft: true,
     },
     {
       question: "How much does it cost?",

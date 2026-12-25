@@ -1,5 +1,4 @@
 import { CoverPhoto } from "@/components/ui/cover-photo";
-import { DraftBadge } from "@/components/ui/draft-badge";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { about } from "@/content/site";
@@ -20,7 +19,6 @@ export const About = () => (
           {about.paragraphs.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
-          <DraftBadge isDraft={about.isDraft} label="Draft text, for Phi to confirm" />
         </div>
       </div>
     </div>

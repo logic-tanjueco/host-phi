@@ -38,7 +38,7 @@ export const Footer = () => (
       <div>
         <Wordmark />
         <p className="mt-3 text-linen">
-          Event host and organizer in {site.city}, {site.country}
+          Event host and organizer in {site.city}
         </p>
         <a
           href={site.facebook}
