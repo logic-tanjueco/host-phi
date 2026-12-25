@@ -19,7 +19,7 @@ const structuredData = {
     addressCountry: site.countryCode,
   },
   areaServed: { "@type": "City", name: site.city },
-  sameAs: confirmedLinks.filter(isWebLink),
+  sameAs: [...confirmedLinks.filter(isWebLink), site.facebook],
   makesOffer: services.items.map(({ name, description }) => ({
     "@type": "Offer",
     itemOffered: { "@type": "Service", name, description },
